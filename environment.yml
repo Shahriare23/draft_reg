@@ -1,0 +1,19 @@
+name: draft_reg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.1
+  - requests
+  - beautifulsoup4
+  - lxml
+  - pandas
+  - nltk
+  - matplotlib
+  - wordcloud
+  - ipykernel
+
+  # for regression / ML additions
+  - numpy
+  - scipy
+  - scikit-learn
+  - statsmodels
